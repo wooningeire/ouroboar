@@ -1,8 +1,9 @@
 <script lang="ts">
-	import favicon from '#lib/assets/favicon.svg';
-	import type { LayoutProps } from './$types';
+import favicon from '#lib/assets/favicon.svg';
+import type { LayoutProps } from './$types';
+import "./index.scss";
 
-	let { children }: LayoutProps = $props();
+let { children }: LayoutProps = $props();
 </script>
 
 <svelte:head>

@@ -1,2 +1,18 @@
-<h1>Welcome to SvelteKit</h1>
-<p>Visit <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> to read the documentation</p>
+<script lang="ts">
+import { SvelteFlowProvider } from "@xyflow/svelte";
+import Diagram from "./Diagram.svelte";
+
+</script>
+
+<main>
+    <SvelteFlowProvider>
+        <Diagram />
+    </SvelteFlowProvider>
+</main>
+
+<style lang="scss">
+    main {
+        width: 100vw;
+        height: 100vh;
+    }
+</style>
